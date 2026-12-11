@@ -1,0 +1,12 @@
+# Design sources and mockups (not part of the deployed site)
+3d/
+UI-UX/
+Vibe_codind/
+Presentations&linkedincovers/
+/*.svg
+Resume to put in the site.pdf
+
+# Local temp files
+.preview-*
+.DS_Store
+Thumbs.db

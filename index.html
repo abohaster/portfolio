@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmoud Ramadan — UI/UX Designer &amp; Vibe Coder</title>
+  <meta
+    name="description"
+    content="Portfolio of Mahmoud Ramadan — UI/UX Designer, Graphic Designer, 3D Designer, and Vibe Coder based in Qena, Egypt."
+  />
+  <link rel="icon" type="image/png" href="assets/brand-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar (Matching Home/About/Resume/Portfolio.svg + Animations.svg) -->
+    <header class="site-header">
+      <a href="#home" class="brand-home-link" data-route="home" aria-label="Mahmoud Designer Home">
+        <img src="assets/brand-mark.png" alt="MD Logo" class="brand-mark-img" />
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link is-active" data-route="home">
+          <span>Home</span>
+          <svg class="nav-squiggle" viewBox="0 0 50 12" fill="none" aria-hidden="true">
+            <path d="M2 9.5C9 6.2 21.8 1.5 19 7C16.2 12.5 36.8 7.8 48 4.2" stroke="#721622" stroke-width="2.8" stroke-linecap="round" />
+          </svg>
+        </a>
+        <a href="#about" class="nav-link" data-route="about">
+          <span>About</span>
+          <svg class="nav-squiggle" viewBox="0 0 50 12" fill="none" aria-hidden="true">
+            <path d="M2 9.5C9 6.2 21.8 1.5 19 7C16.2 12.5 36.8 7.8 48 4.2" stroke="#721622" stroke-width="2.8" stroke-linecap="round" />
+          </svg>
+        </a>
+        <a href="#resume" class="nav-link" data-route="resume">
+          <span>Resume</span>
+          <svg class="nav-squiggle" viewBox="0 0 50 12" fill="none" aria-hidden="true">
+            <path d="M2 9.5C9 6.2 21.8 1.5 19 7C16.2 12.5 36.8 7.8 48 4.2" stroke="#721622" stroke-width="2.8" stroke-linecap="round" />
+          </svg>
+        </a>
+        <a href="#portfolio" class="nav-link" data-route="portfolio">
+          <span>Portfolio</span>
+          <svg class="nav-squiggle" viewBox="0 0 50 12" fill="none" aria-hidden="true">
+            <path d="M2 9.5C9 6.2 21.8 1.5 19 7C16.2 12.5 36.8 7.8 48 4.2" stroke="#721622" stroke-width="2.8" stroke-linecap="round" />
+          </svg>
+        </a>
+        <a href="#contact" class="nav-link" data-route="contact">
+          <span>Contact</span>
+          <svg class="nav-squiggle" viewBox="0 0 50 12" fill="none" aria-hidden="true">
+            <path d="M2 9.5C9 6.2 21.8 1.5 19 7C16.2 12.5 36.8 7.8 48 4.2" stroke="#721622" stroke-width="2.8" stroke-linecap="round" />
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <!-- Main View Container -->
+    <main class="main-stage">
+      <!-- ==================== HOME VIEW ==================== -->
+      <section id="view-home" class="page-view is-active" data-view="home" aria-labelledby="home-title">
+        <div class="home-split">
+          <div class="home-intro-col">
+            <p class="home-eyebrow">HI THERE!</p>
+
+            <div class="hero-stage" id="heroStage" tabindex="0" aria-label="I'm Mahmoud — interactive portrait">
+              <div class="hero-cutout-wrap" aria-hidden="true">
+                <img src="assets/mahmoud-cutout.png" alt="Mahmoud Ramadan" class="hero-cutout-img" />
+              </div>
+              <h1 id="home-title" class="hero-title">
+                <span class="hero-im">I’m</span>
+                <span class="hero-name">Mahmoud</span>
+              </h1>
+            </div>
+
+            <!-- Rolling Role Ticker (Matching Animations.svg clip0..clip3) -->
+            <div class="role-ticker" aria-live="polite">
+              <ul class="role-ticker-track">
+                <li class="role-ticker-item">UI / UX DESIGNER</li>
+                <li class="role-ticker-item">GRAPHIC DESIGNER</li>
+                <li class="role-ticker-item">VIBE CODER</li>
+                <li class="role-ticker-item" aria-hidden="true">UI / UX DESIGNER</li>
+              </ul>
+            </div>
+
+            <p class="home-intro-text">
+              Multidisciplinary designer and developer crafting user-centered interfaces, 3D visuals, and
+              fast AI-assisted prototypes.
+            </p>
+
+            <div class="home-actions">
+              <a href="#portfolio" class="btn-primary" data-route="portfolio">Explore Portfolio</a>
+              <a href="#about" class="btn-outline" data-route="about">About Me</a>
+            </div>
+          </div>
+
+          <div class="home-visual-col">
+            <div class="logo-stage" id="logoStage">
+              <div class="logo-orbit logo-orbit--outer" aria-hidden="true"><span class="logo-orbit-dot"></span></div>
+              <div class="logo-orbit logo-orbit--inner" aria-hidden="true"></div>
+
+              <span class="logo-chip logo-chip--uiux">UI / UX</span>
+              <span class="logo-chip logo-chip--three-d">3D</span>
+              <span class="logo-chip logo-chip--vibe">Vibe Coding</span>
+              <span class="logo-chip logo-chip--brand">Branding</span>
+
+              <div class="logo-disc-wrap">
+                <div class="logo-disc">
+                  <img
+                    src="assets/brand-mark.png"
+                    alt="MD — Mahmoud Designer logo"
+                    class="home-brand-mark"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <p class="logo-stage-caption">Multidisciplinary designer &amp; developer</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT VIEW ==================== -->
+      <section id="view-about" class="page-view" data-view="about" aria-labelledby="about-title" hidden>
+        <div class="about-layout">
+          <div class="about-bio-block">
+            <h1 id="about-title" class="serif-heading">Hi, I’m Mahmoud.</h1>
+            <div class="about-copy">
+              <p>
+                I’m a Product &amp; Creative Lead with a multi-disciplinary background spanning UI/UX design,
+                AI-driven rapid development (Vibe Coding), web development, video editing, and advertising strategy.
+              </p>
+              <p>
+                I bridge the gap between creative vision and technical execution, combining design thinking, emerging
+                technologies, and strategic problem-solving to transform ideas into meaningful digital products. I
+                enjoy exploring the entire creative process, from understanding user needs and defining product concepts
+                to designing intuitive interfaces, developing functional prototypes, and creating engaging digital
+                content.
+              </p>
+              <p>
+                Whether leading a team through end-to-end product discovery, crafting high-converting video ad
+                campaigns, building interactive experiences, or shipping functional prototypes using modern AI-powered
+                workflows, I focus on connecting creativity with practical execution. My approach combines curiosity,
+                experimentation, and a user-centered mindset to create solutions that are not only visually compelling
+                but also functional, accessible, and aligned with real business objectives.
+              </p>
+              <p>
+                My goal is always the same: deliver real business impact through exceptional design, innovative
+                thinking, and technology-driven solutions.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-bottom-grid">
+            <div class="stats-card" aria-label="Experience statistics">
+              <div class="stat-cell stat-top-left">
+                <span class="stat-number" data-count="3">3+</span>
+                <span class="stat-label">Years of experience</span>
+              </div>
+              <div class="stat-cell stat-top-right">
+                <span class="stat-number" data-count="50">50+</span>
+                <span class="stat-label">Projects Done</span>
+              </div>
+              <div class="stat-cell stat-bottom-left">
+                <span class="stat-number" data-count="20">20+</span>
+                <span class="stat-label">Projects Lead</span>
+              </div>
+              <div class="stat-cell stat-bottom-right">
+                <span class="stat-number">QSC</span>
+                <span class="stat-label">Club Founder &amp; Design Lead</span>
+              </div>
+            </div>
+
+            <div class="what-i-do-block">
+              <h2 class="serif-subheading">What I Do?</h2>
+              <ul class="what-i-do-list">
+                <li>UI/UX Designs</li>
+                <li>Vibe Coding</li>
+                <li>Media &amp; Ads</li>
+                <li>Leadership: Guiding cross-functional teams from concept to launch.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== RESUME VIEW ==================== -->
+      <section id="view-resume" class="page-view" data-view="resume" aria-labelledby="resume-edu-title" hidden>
+        <div class="resume-layout">
+          <div class="resume-top-bar">
+            <div>
+              <h1 id="resume-edu-title" class="resume-section-title">Education</h1>
+            </div>
+            <a
+              href="assets/Mahmoud-Ramadan-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary btn-sm"
+            >
+              Download Full CV (PDF)
+            </a>
+          </div>
+
+          <div class="resume-grid" id="educationGrid"></div>
+
+          <h2 class="resume-section-title resume-section-gap">Experience, Leadership &amp; Competitions</h2>
+          <div class="resume-grid" id="experienceGrid"></div>
+
+          <div class="skills-strip">
+            <h2 class="skills-heading">Core Skills</h2>
+            <div class="skills-pills" id="skillsPills"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PORTFOLIO VIEW ==================== -->
+      <section id="view-portfolio" class="page-view" data-view="portfolio" aria-label="Portfolio Showcase" hidden>
+        <div class="portfolio-layout">
+          <div class="portfolio-filters" role="tablist" aria-label="Project categories" id="portfolioFilters">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-filter="ui-ux" role="tab" aria-selected="false">UI-UX</button>
+            <button type="button" class="filter-tab" data-filter="3d" role="tab" aria-selected="false">3D &amp; Blender</button>
+            <button type="button" class="filter-tab" data-filter="vibecoding" role="tab" aria-selected="false">VibeCoding</button>
+            <button type="button" class="filter-tab" data-filter="other" role="tab" aria-selected="false">Other</button>
+          </div>
+
+          <div class="portfolio-scroll-region" id="portfolioScrollRegion">
+            <div class="portfolio-grid" id="portfolioGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT VIEW ==================== -->
+      <section id="view-contact" class="page-view" data-view="contact" aria-labelledby="contact-title" hidden>
+        <div class="contact-layout">
+          <div class="contact-info-col">
+            <p class="home-eyebrow">LET’S WORK TOGETHER</p>
+            <h1 id="contact-title" class="serif-heading">Get in touch.</h1>
+            <p class="contact-lead">
+              Have a product idea, UI/UX redesign, 3D visual, or rapid prototype in mind? Reach out directly or send a
+              brief below.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <span class="contact-badge">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:abohaster@gmail.com" class="contact-link">abohaster@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="abohaster@gmail.com">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-badge">Phone</span>
+                <div class="contact-value-row">
+                  <a href="tel:+201123389108" class="contact-link">+20 112 338 9108</a>
+                  <button type="button" class="copy-btn" data-copy="+201123389108">Copy</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-badge">Location</span>
+                <div class="contact-value-row">
+                  <span class="contact-text">Qus – Qena, Egypt</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <p class="contact-socials-label">Find me online</p>
+              <div class="social-links">
+                <a
+                  class="social-link"
+                  href="https://www.linkedin.com/in/mahmoud-ramadan-662778373"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Mahmoud Ramadan on LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="https://www.facebook.com/share/1DcorokgFN/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Mahmoud Ramadan on Facebook"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.24 10.44 22v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.23.2 2.23.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.91h-2.34V22C18.34 21.24 22 17.08 22 12.06z" />
+                  </svg>
+                  <span>Facebook</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="https://www.instagram.com/el_70k4/?utm_source=ig_web_button_share_sheet"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Mahmoud Ramadan on Instagram"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.8c-3.15 0-3.52.01-4.76.07-1.15.05-1.77.24-2.18.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.35 1.03-.4 2.18-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.05 1.15.24 1.77.4 2.18.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.35 2.18.4 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c1.15-.05 1.77-.24 2.18-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.35-1.03.4-2.18.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.05-1.15-.24-1.77-.4-2.18a3.6 3.6 0 0 0-.88-1.35 3.6 3.6 0 0 0-1.35-.88c-.41-.16-1.03-.35-2.18-.4-1.24-.06-1.61-.07-4.76-.07zm0 3.06a4.98 4.98 0 1 1 0 9.96 4.98 4.98 0 0 1 0-9.96zm0 8.21a3.23 3.23 0 1 0 0-6.46 3.23 3.23 0 0 0 0 6.46zm6.34-8.41a1.16 1.16 0 1 1-2.32 0 1.16 1.16 0 0 1 2.32 0z" />
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form-card" id="contactForm" novalidate>
+            <h2 class="form-title">Send a Quick Brief</h2>
+            <p class="form-hint">Delivered straight to my inbox — no mail app required.</p>
+
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input
+                id="senderName"
+                name="name"
+                type="text"
+                placeholder="e.g. Sara Eldeep"
+                autocomplete="name"
+                required
+                aria-describedby="senderNameError"
+              />
+              <span class="field-error" id="senderNameError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input
+                id="senderEmail"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+                aria-describedby="senderEmailError"
+              />
+              <span class="field-error" id="senderEmailError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label>Project Focus</label>
+              <div class="topic-chips" id="topicChips">
+                <button type="button" class="topic-chip is-selected" data-topic="UI/UX Design">UI/UX Design</button>
+                <button type="button" class="topic-chip" data-topic="Vibe Coding">Vibe Coding</button>
+                <button type="button" class="topic-chip" data-topic="3D & Blender">3D &amp; Blender</button>
+                <button type="button" class="topic-chip" data-topic="Presentations & Branding">Branding / Decks</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your project, timeline, and goals..."
+                required
+                aria-describedby="senderMessageError"
+              ></textarea>
+              <span class="field-error" id="senderMessageError" aria-live="polite"></span>
+            </div>
+
+            <label class="form-honeypot" aria-hidden="true">
+              <input type="checkbox" name="botcheck" id="botcheck" tabindex="-1" autocomplete="off" />
+              Leave this field unchecked
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary" id="contactSubmit">Send Message</button>
+              <span class="form-feedback" id="formFeedback" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Portfolio Case-Study Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close project preview">&times;</button>
+
+      <div class="modal-media">
+        <img id="modalMainImage" src="" alt="" class="modal-main-img" />
+        <div class="modal-thumbs" id="modalThumbs"></div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta-row">
+          <span class="modal-category-pill" id="modalCategory"></span>
+          <span class="modal-year" id="modalYear"></span>
+        </div>
+        <h2 id="modalTitle" class="modal-title"></h2>
+        <p id="modalDescription" class="modal-description"></p>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/email-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
